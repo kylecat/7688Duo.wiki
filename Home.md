@@ -18,3 +18,5 @@ LinkIt Smart 7688 與 7688 Duo 這款開發板有內置 Wifi， 兩個 MICRO USB
 * Card Reader : Micro-SD only
 * RAM : 128MB DDR2
 * Flash Memory : 32 MB
+
+[資料來源](http://oranwind.org/linkit-7688-linkit-smart-76887688-duo-ji-chu-jiao-xue/)
