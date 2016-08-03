@@ -16,25 +16,33 @@
 ## 安裝 mBlock(不支援：跳過)
 
 # Arduino教程 part2
-## 開始coding
-### 程式碼結構
-1. 引入外部資料庫
-- 範例：#include "DHT.h" 
+## 程式碼結構
+### 引入外部資料庫
+* 範例：#include "DHT.h" 
 
-2. 宣告區
+### 宣告區
 * 主要功能：放平常容易改設定的參數(如：pin腳位)
 * 範例：#define DHTPIN 12
 
-3. 自訂程式區
+### 自訂程式區
 * 主要功能：在啟動區或循環區會呼叫的函數，先寫在這邊
 
-4. 啟動區(void setup(){})：**必要**
+### 啟動區(void setup(){})：**必要**
 * 主要功能：設定使用pin、通訊port設定、初始化
 * micro SD port:Serial.begin(9600);
 * MCU對MPU port:Serial1.begin(57600);
 
-5. 循環區(void loop(){})：**必要**
+### 循環區(void loop(){})：**必要**
 * 主要功能：讓arduino一直做重複的工作
 
 # Arduino教程 part3
 [官方網站教學](https://www.arduino.cc/en/Tutorial/HomePage)
+## 目標：實作每個範例(陸續補充)
+* Built-In Examples **必要**
+* Examples from Libraries 
+* Foundations **必要**
+
+# Arduino教程 part4
+## 目標：整點讀取溫溼度資料並轉發MPU
+## 資料格式：JSON (待克服)
+## 需要零件：DHT11溫溼度感測模組(ok)、RTC時鐘模組 (待購入)
