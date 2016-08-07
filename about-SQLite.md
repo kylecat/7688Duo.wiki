@@ -9,3 +9,5 @@ http://tw.gitbook.net/sqlite/sqlite_select_query.html
 http://lightluo.blogspot.tw/2011/05/tabletable.html
 
 http://zetcode.com/db/sqlitepythontutorial/
+
+http://www.cnblogs.com/tobeprogramer/p/3982417.html
