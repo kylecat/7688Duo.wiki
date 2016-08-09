@@ -15,4 +15,4 @@
 * 搜尋     opkg search | grep [keyword]
 
 ### 背景執行程式(未驗證)
-[參考資料](http://linuxdiary.blogspot.tw/2007/10/blog-post_30.html)
+[參考資料：鳥哥的linux私房菜](http://linux.vbird.org/linux_basic/0440processcontrol.php)
