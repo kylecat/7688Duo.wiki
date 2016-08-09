@@ -11,4 +11,8 @@
 ### 軟體安裝包(待整理)
 
 [說明文件](https://wiki.openwrt.org/zh-cn/doc/techref/opkg)
-* 指令 opkg
+* 安裝指令 opkg
+* 搜尋     opkg search | grep [keyword]
+
+### 背景執行程式(未驗證)
+[參考資料](http://linuxdiary.blogspot.tw/2007/10/blog-post_30.html)
