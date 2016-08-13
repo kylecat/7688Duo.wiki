@@ -1,4 +1,4 @@
-# Arduino教程 part1
+# Arduino摸索 part1
 ## 開發環境
 * 參考資料：[[CodeData]mBlock & Arduino（1）哈囉！LED！](http://www.codedata.com.tw/social-coding/mblock-arduino-1-hello-led/)
 1.安裝 Arduino IED
@@ -15,7 +15,7 @@
 
 ## 安裝 mBlock(不支援：跳過)
 
-# Arduino教程 part2
+# Arduino摸索 part2
 ## 程式碼結構
 ### 引入外部資料庫
 * 範例：#include "DHT.h" 
@@ -35,14 +35,15 @@
 ### 循環區(void loop(){})：**必要**
 * 主要功能：讓arduino一直做重複的工作
 
-# Arduino教程 part3
+# Arduino摸索 part3
 [官方網站教學](https://www.arduino.cc/en/Tutorial/HomePage)
 ## 目標：實作每個範例(陸續補充)
 * Built-In Examples **必要**
 * Examples from Libraries 
 * Foundations **必要**
 
-# Arduino教程 part4
-## 目標：整點讀取溫溼度資料並轉發MPU
-## 資料格式：JSON (待克服)
-## 需要零件：DHT11溫溼度感測模組(ok)、RTC時鐘模組 (待購入)
+# Arduino摸索 part4
+## 目標：讀取溫溼度資料並轉發給MPU
+## 資料格式：JSON
+## 需要零件：DHT11溫溼度感測模組
+## 程式碼：DHT11(還沒寫)
