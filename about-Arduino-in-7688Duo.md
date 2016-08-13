@@ -5,12 +5,12 @@
 2. 記得增加7688Duo的擴充
 
 ### Step 1：設定 7688 Duo 開發板環境
-採用的開發工具皆為官方所提供的 Arduino Software (IDE)，操作步驟如下所示:
+採用的開發工具皆為官方所提供的 Arduino Software (IDE)，操作步驟如下:
 
-2.1. 下載開發工具
-2.2. 安裝後使用micro-USB與電腦連線，利用我的電腦確認目前連線serial port
-2.3. 開啟 Arduino IDE，安裝 LinkitSmart 套件，先點選Preferences，加入 Additional Boards Manager URLs 如下連結: http://download.labs.mediatek.com/package_mtk_linkit_smart_7688_test_index.json
-2.4. 在 Arduino IDE的 Boards Manager下載安裝驅動程式 
+* 下載開發工具
+* 安裝後使用micro-USB與電腦連線，利用我的電腦確認目前連線serial port
+* 開啟 Arduino IDE，安裝 LinkitSmart 套件，先點選Preferences，在 Additional Boards Manager URLs 加入連結: http://download.labs.mediatek.com/package_mtk_linkit_smart_7688_test_index.json
+* 在 Arduino IDE的 Boards Manager下載安裝驅動程式 
 
 [參考資料：[ Linkit smart 7688 ] LinkIt Smart 7688 / 7688 Duo 基礎教學](http://oranwind.org/linkit-7688-linkit-smart-76887688-duo-ji-chu-jiao-xue/)
 
