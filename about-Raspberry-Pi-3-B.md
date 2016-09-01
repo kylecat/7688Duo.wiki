@@ -15,9 +15,12 @@ http://blog.itist.tw/2016/03/using-raspberry-pi-3-as-wifi-ap-with-raspbian-jessi
 3. 處理Failed to start nginx.service: Unit nginx.service failed to load: No such file or directory 
 
 ** 增加nginx.service檔 位置：/lib/systemd/system/nginx.service
+
 ** 從新讀取 systemctl ：sudo systemctl daemon-reload
 
-`[Unit]
+
+`
+[Unit]
 Description=The NGINX HTTP and reverse proxy server
 After=syslog.target network.target remote-fs.target nss-lookup.target
 
@@ -31,4 +34,5 @@ ExecStop=/bin/kill -s QUIT $MAINPID
 PrivateTmp=true
 
 [Install]
-WantedBy=multi-user.target`
+WantedBy=multi-user.target
+`
