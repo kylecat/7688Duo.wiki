@@ -8,3 +8,24 @@ http://blog.itist.tw/2016/03/using-raspberry-pi-3-as-wifi-ap-with-raspbian-jessi
 [顯示中文K>](http://www.kenming.idv.tw/raspberry-pi_post-installation_and_zh-tw-locale_building)
 
 [安裝nginx,uwgi,django](http://yehnan.blogspot.tw/2015/12/raspbiannginxphpuwsgidjango.html)
+要修改地方：
+1. 安裝後nginx 位置在 /usr/local/nginx/sbin/nginx  <--在安裝目錄下的sbin資料夾中
+2. 要把nginx添加到系統指令李：sudo ln -s /usr/local/nginx/sbin/nginx /usr/local/sbin/nginx (增加連結到默認的PATH)
+3. 處理Failed to start nginx.service: Unit nginx.service failed to load: No such file or directory 
+** 增加nginx.service檔 位置：/lib/systemd/system/nginx.service
+** 從新讀取 systemctl ：sudo systemctl daemon-reload
+`[Unit]
+Description=The NGINX HTTP and reverse proxy server
+After=syslog.target network.target remote-fs.target nss-lookup.target
+
+[Service]
+Type=forking
+PIDFile=/run/nginx.pid
+ExecStartPre=/usr/sbin/nginx -t
+ExecStart=/usr/sbin/nginx
+ExecReload=/bin/kill -s HUP $MAINPID
+ExecStop=/bin/kill -s QUIT $MAINPID
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target`
