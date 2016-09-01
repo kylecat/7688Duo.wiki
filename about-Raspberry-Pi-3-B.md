@@ -5,15 +5,18 @@
 http://blog.itist.tw/2016/03/using-raspberry-pi-3-as-wifi-ap-with-raspbian-jessie.html
 
 [安裝 DS3231模組](https://www.taiwaniot.com.tw/shop/extended-module/raspberry-pi-part/ds3231-rtc-%E9%AB%98%E7%B2%BE%E5%BA%A6%E6%99%82%E9%90%98%E6%A8%A1%E7%B5%84-%E9%81%A9%E7%94%A8-raspberry-pi-%E6%A8%B9%E8%8E%93%E6%B4%BE%E5%85%A8%E7%B3%BB%E5%88%97%E9%96%8B%E7%99%BC%E6%9D%BF/)
-[顯示中文K>](http://www.kenming.idv.tw/raspberry-pi_post-installation_and_zh-tw-locale_building)
+[顯示中文](http://www.kenming.idv.tw/raspberry-pi_post-installation_and_zh-tw-locale_building)
 
 [安裝nginx,uwgi,django](http://yehnan.blogspot.tw/2015/12/raspbiannginxphpuwsgidjango.html)
 要修改地方：
+
 1. 安裝後nginx 位置在 /usr/local/nginx/sbin/nginx  <--在安裝目錄下的sbin資料夾中
 2. 要把nginx添加到系統指令李：sudo ln -s /usr/local/nginx/sbin/nginx /usr/local/sbin/nginx (增加連結到默認的PATH)
 3. 處理Failed to start nginx.service: Unit nginx.service failed to load: No such file or directory 
+
 ** 增加nginx.service檔 位置：/lib/systemd/system/nginx.service
 ** 從新讀取 systemctl ：sudo systemctl daemon-reload
+
 `[Unit]
 Description=The NGINX HTTP and reverse proxy server
 After=syslog.target network.target remote-fs.target nss-lookup.target
