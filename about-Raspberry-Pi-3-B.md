@@ -18,8 +18,7 @@ http://blog.itist.tw/2016/03/using-raspberry-pi-3-as-wifi-ap-with-raspbian-jessi
 
 ** 從新讀取 systemctl ：sudo systemctl daemon-reload
 
-`
-
+============nginx.service檔內容============
 [Unit]
 Description=The NGINX HTTP and reverse proxy server
 After=syslog.target network.target remote-fs.target nss-lookup.target
@@ -35,5 +34,4 @@ PrivateTmp=true
 
 [Install]
 WantedBy=multi-user.target
-
-`
+============nginx.service檔內容============
