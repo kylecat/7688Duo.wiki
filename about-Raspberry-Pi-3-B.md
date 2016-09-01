@@ -13,6 +13,7 @@ http://blog.itist.tw/2016/03/using-raspberry-pi-3-as-wifi-ap-with-raspbian-jessi
 1. 安裝後nginx 位置在 /usr/local/nginx/sbin/nginx  <--在安裝目錄下的sbin資料夾中
 2. 要把nginx添加到系統指令李：sudo ln -s /usr/local/nginx/sbin/nginx /usr/local/sbin/nginx (增加連結到默認的PATH)
 3. 處理Failed to start nginx.service: Unit nginx.service failed to load: No such file or directory 
+4. 系統服務載入失敗Active: failed (Result: timeout)：找不到nginx.pid檔(nginx啟動後放在/usr/local/nginx/logs/資料夾下)
 
 ** 增加nginx.service檔 位置：/lib/systemd/system/nginx.service
 
@@ -26,7 +27,7 @@ After=syslog.target network.target remote-fs.target nss-lookup.target
 
 [Service]
 Type=forking
-PIDFile=/run/nginx.pid
+PIDFile=/usr/local/nginx/logs/nginx.pid  #指定pid檔位置 /run/ ; /var/run/ 都不會有
 ExecStartPre=/usr/sbin/nginx -t
 ExecStart=/usr/sbin/nginx
 ExecReload=/bin/kill -s HUP $MAINPID
