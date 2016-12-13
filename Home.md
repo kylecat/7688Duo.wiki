@@ -24,6 +24,11 @@ LinkIt Smart 7688 與 7688 Duo 這款開發板有內置 Wifi， 兩個 MICRO USB
 ##  訊息的控制架構
 
 ![控制架構](https://iamblue.gitbooks.io/linkit-smart-nodejs/content/zh-TW/intro/7688&Duo.png)
+
+
+***
+##  系統架構
+
 ![系統架構](http://i.imgur.com/DxBmyLi.png)
 
 ##  7688Duo的腳位圖
@@ -31,34 +36,50 @@ LinkIt Smart 7688 與 7688 Duo 這款開發板有內置 Wifi， 兩個 MICRO USB
 ![7688Duo的腳位](http://www.icshopping.com.tw/368030800843/desc2.png)
 
 # 系統初始化 (開發手冊P16 2.3.2節)
+
 * 插上電源後請靜置一段時間讓它完成開機 ( 這步驟一定要做 )。
+
 * LinkIt smart 7688 && LinkIt smart 7688 Duo: wifi 鍵按下 20 秒。
+
 * 放開後，就會開始看到橘色燈閃爍代表 reset 中
+
 * 靜置一段時間後，用你的電腦觀察是否有新的 LinkIt_smart_7688_XXXX 若有代表即完成。
 
 [資料來源-重置](https://iamblue.gitbooks.io/linkit-smart-nodejs/content/zh-TW/intro/reset_7688.html)
 
 ## wifi掛點急救：解磚──更新韌體（firmware update）
 我們將完整的做法詳列如下：
-1. 從MTK官網下載啟動映像檔 lks7688.img[5]。
+
+1. 從MTK官網下載啟動映像檔 lks7688.img。
+
 2. 將I備妥的檔案複製到USB隨身碟（handy drive）的根目錄（root directory）下（根目錄不需清空）。
+
 3. 將此隨身碟連到7688 Duo的USB埠（port）![7688Duo 接USB](http://blog.cavedu.com/wp-content/uploads/2016/07/004-1-1024x819.png)
+
 4. 同時按下Wi-Fi及MPU的重置鈕，再放開MPU重置鈕後，Wi-Fi的LED燈會亮起，等燈號熄滅再放開WiFi鈕。
+
 5. 此時7688 Duo會開始讀取啟動程式（Wi-Fi LED會快速閃爍）並將它升級（upgrade）。[YouTube「MediaTek LinkIt™ Smart 7688 tutorial - Bootloader upgrade with USB」影片](https://youtu.be/FFPtL2ZKKD8)
 
 [資料來源-linkit-smart-7688-duo-wi-fi-掛點急救篇](http://blog.cavedu.com/%E7%89%A9%E8%81%AF%E7%B6%B2/linkit/linkit-smart-7688-duo-wi-fi-%E6%8E%9B%E9%BB%9E%E6%80%A5%E6%95%91%E7%AF%87/)
 
-## AP的初始IP位置 192.168.100.1
+## 設定
+** AP的初始IP位置 192.168.100.1
 
-## 無法設定為station mode時的解決方法
-# 網頁設定好從開機會跳回AP mode  --> 用PuTTY連進去使用System Console
+** 無法設定為station mode時的解決方法
+* 網頁設定好從開機會跳回AP mode  --> 用PuTTY連進去使用System Console
+
 輸入：`
-# uci set wireless.sta.ssid=MyAP
-# uci set wireless.sta.encryption=psk2
-# uci set wireless.sta.key=12345678
-# uci set wireless.sta.disabled=0
-# uci commit
-# wifi 
+uci set wireless.sta.ssid=MyAP
+
+uci set wireless.sta.encryption=psk2
+
+uci set wireless.sta.key=12345678
+
+uci set wireless.sta.disabled=0
+
+uci commit
+
+wifi 
 `
 
 ** 參考資料
