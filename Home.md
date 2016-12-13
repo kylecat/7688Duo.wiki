@@ -69,8 +69,8 @@ LinkIt Smart 7688 與 7688 Duo 這款開發板有內置 Wifi， 兩個 MICRO USB
 
 * 網頁設定好從開機會跳回AP mode  --> 用PuTTY連進去使用System Console
 
-*輸入：`
-uci set wireless.sta.ssid=MyAP
+*輸入：
+`uci set wireless.sta.ssid=MyAP
 
 uci set wireless.sta.encryption=psk2
 
@@ -80,8 +80,7 @@ uci set wireless.sta.disabled=0
 
 uci commit
 
-wifi 
-`
+wifi`
 
 # 參考資料
 
