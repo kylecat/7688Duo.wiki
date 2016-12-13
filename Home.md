@@ -19,4 +19,8 @@ LinkIt Smart 7688 與 7688 Duo 這款開發板有內置 Wifi， 兩個 MICRO USB
 * RAM : 128MB DDR2
 * Flash Memory : 32 MB
 
+[官方網站](https://labs.mediatek.com/site/zntw/developer_tools/mediatek_linkit_smart_7688/hdk_intro/index.gsp)
+[原廠韌體](https://labs.mediatek.com/site/zntw/developer_tools/mediatek_linkit_smart_7688/sdt_intro/index.gsp)
+[開發手冊](https://mediatek-stage.developerprogram.org/fileMedia/download/87c801b5-d1e6-4227-9a29-b5421f2955ac#page=45&zoom=auto,70,239)
+[原廠文件](https://labs.mediatek.com/fileMedia/download/4ef033b8-80ca-4cdb-9ad6-1c23836c63de)
 [資料來源](http://oranwind.org/linkit-7688-linkit-smart-76887688-duo-ji-chu-jiao-xue/)
