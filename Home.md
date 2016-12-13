@@ -19,7 +19,7 @@ LinkIt Smart 7688 與 7688 Duo 這款開發板有內置 Wifi， 兩個 MICRO USB
 * RAM : 128MB DDR2
 * Flash Memory : 32 MB
 
-[資料來源](http://oranwind.org/linkit-7688-linkit-smart-76887688-duo-ji-chu-jiao-xue/)
+[資料來源-規格](http://oranwind.org/linkit-7688-linkit-smart-76887688-duo-ji-chu-jiao-xue/)
 
 ##  連線方式
 
@@ -31,7 +31,13 @@ LinkIt Smart 7688 與 7688 Duo 這款開發板有內置 Wifi， 兩個 MICRO USB
 * 放開後，就會開始看到橘色燈閃爍代表 reset 中
 * 靜置一段時間後，用你的電腦觀察是否有新的 LinkIt_smart_7688_XXXX 若有代表即完成。
 
-[資料來源](https://iamblue.gitbooks.io/linkit-smart-nodejs/content/zh-TW/intro/reset_7688.html)
+[資料來源-重置](https://iamblue.gitbooks.io/linkit-smart-nodejs/content/zh-TW/intro/reset_7688.html)
+
+## wifi掛點急救
+
+[資料來源-急救](http://blog.cavedu.com/%E7%89%A9%E8%81%AF%E7%B6%B2/linkit/linkit-smart-7688-duo-wi-fi-%E6%8E%9B%E9%BB%9E%E6%80%A5%E6%95%91%E7%AF%87/)
+
+
 
 ** 參考資料
 
