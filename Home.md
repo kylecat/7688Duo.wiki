@@ -45,7 +45,7 @@ LinkIt Smart 7688 與 7688 Duo 這款開發板有內置 Wifi， 兩個 MICRO USB
 
 * 靜置一段時間後，用你的電腦觀察是否有新的 LinkIt_smart_7688_XXXX 若有代表即完成。
 
-[資料來源-重置](https://iamblue.gitbooks.io/linkit-smart-nodejs/content/zh-TW/intro/reset_7688.html)
+[資料來源-LinkIt smart 7688 x Nodejs](https://iamblue.gitbooks.io/linkit-smart-nodejs/content/zh-TW/intro/reset_7688.html)
 
 ## wifi掛點急救：解磚──更新韌體（firmware update）
 我們將完整的做法詳列如下：
