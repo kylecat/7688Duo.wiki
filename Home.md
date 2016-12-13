@@ -25,12 +25,12 @@ LinkIt Smart 7688 與 7688 Duo 這款開發板有內置 Wifi， 兩個 MICRO USB
 
 ![控制架構](https://iamblue.gitbooks.io/linkit-smart-nodejs/content/zh-TW/intro/7688&Duo.png)
 
-
 ***
 ##  系統架構
 
 ![系統架構](http://i.imgur.com/DxBmyLi.png)
 
+***
 ##  7688Duo的腳位圖
 
 ![7688Duo的腳位](http://www.icshopping.com.tw/368030800843/desc2.png)
@@ -63,12 +63,13 @@ LinkIt Smart 7688 與 7688 Duo 這款開發板有內置 Wifi， 兩個 MICRO USB
 [資料來源-linkit-smart-7688-duo-wi-fi-掛點急救篇](http://blog.cavedu.com/%E7%89%A9%E8%81%AF%E7%B6%B2/linkit/linkit-smart-7688-duo-wi-fi-%E6%8E%9B%E9%BB%9E%E6%80%A5%E6%95%91%E7%AF%87/)
 
 ## 設定
-** AP的初始IP位置 192.168.100.1
+* AP的初始IP位置 192.168.100.1
 
-** 無法設定為station mode時的解決方法
+### 無法設定為station mode時的解決方法
+
 * 網頁設定好從開機會跳回AP mode  --> 用PuTTY連進去使用System Console
 
-輸入：`
+*輸入：`
 uci set wireless.sta.ssid=MyAP
 
 uci set wireless.sta.encryption=psk2
@@ -82,7 +83,7 @@ uci commit
 wifi 
 `
 
-** 參考資料
+# 參考資料
 
 1. [官方網站](https://labs.mediatek.com/site/zntw/developer_tools/mediatek_linkit_smart_7688/hdk_intro/index.gsp)
 
