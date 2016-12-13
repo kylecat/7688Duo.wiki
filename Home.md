@@ -21,6 +21,10 @@ LinkIt Smart 7688 與 7688 Duo 這款開發板有內置 Wifi， 兩個 MICRO USB
 
 [資料來源](http://oranwind.org/linkit-7688-linkit-smart-76887688-duo-ji-chu-jiao-xue/)
 
+##  連線方式
+
+![連線方式](https://iamblue.gitbooks.io/linkit-smart-nodejs/content/zh-TW/intro/7688&Duo.png)
+
 # 系統初始化 (開發手冊P16 2.3.2節)
 * 插上電源後請靜置一段時間讓它完成開機 ( 這步驟一定要做 )。
 * LinkIt smart 7688 && LinkIt smart 7688 Duo: wifi 鍵按下 20 秒。
