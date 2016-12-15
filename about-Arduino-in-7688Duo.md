@@ -3,6 +3,7 @@
 * 參考資料：[[CodeData]mBlock & Arduino（1）哈囉！LED！](http://www.codedata.com.tw/social-coding/mblock-arduino-1-hello-led/)
 1. 安裝 Arduino IED
 2. 記得增加7688Duo的擴充
+* [補充資料](http://yhhuang1966.blogspot.tw/2015/09/arduino.html)
 
 ### Step 1：設定 7688 Duo 開發板環境
 採用的開發工具皆為官方所提供的 Arduino Software (IDE)，操作步驟如下:
