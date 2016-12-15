@@ -49,6 +49,9 @@
 ## 需要零件：DHT11溫溼度感測模組
 ## 程式碼：DHT11(還沒寫)
 
+# particalate sensor (PMS5003(G5))
+[懸浮微粒感測器 G5(PMS5003) 與 G7(PMS7003) 比較](http://aqicn.org/sensor/pms5003-7003/)
+
 # CO2 Sensor (MH-Z19)
 [AirQuality-CO2-MH-Z14.ino](https://github.com/empierre/arduino/blob/master/AirQuality-CO2-MH-Z14.ino)
 
