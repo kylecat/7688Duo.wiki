@@ -19,8 +19,11 @@
 
 # Arduino摸索 part2
 ## 程式碼結構
-### 引入外部資料庫
-* 範例：#include "DHT.h" 
+### 引入外部的資料庫
+* 範例：#include "DHT.h" //待確認
+
+### 引入內部的資料庫
+* 範例：#include <DHT.h> //待確認
 
 ### 宣告區
 * 主要功能：放平常容易改設定的參數(如：pin腳位)
@@ -59,3 +62,7 @@
 [MH-Z19 UART 和 PWM讀值比較 ](http://electronics.stackexchange.com/questions/262473/mh-z19-co2-sensor-giving-diferent-values-using-uart-and-pwm)
 
 [Z19範本](https://github.com/jehy/arduino-esp8266-mh-z19-serial)
+
+# 0.96 inch OLED I2C (PMS5003(G5))
+[SSD1306 oled driver library](https://github.com/adafruit/Adafruit_SSD1306)
+[參考資料](http://arduino-er.blogspot.tw/2016/04/nodemcu-esp8266-to-display-on-128x64.html)
