@@ -70,3 +70,7 @@
 ## Arduino撰寫自己的程式庫
 * [Arduino撰寫自己的程式庫](http://yehnan.blogspot.tw/2013/01/arduino.html)
 * [C++學習資源](http://pydoing.blogspot.tw/2012/10/cpp-Understanding-of-cpp-progamming-language.html)
+
+## 把數據打包成JASON格式
+*
+*[ArduinoJsonWiKi](https://github.com/bblanchon/ArduinoJson/wiki/Encoding-JSON)
