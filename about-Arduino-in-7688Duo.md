@@ -51,7 +51,7 @@
 ## 目標：讀取溫溼度資料並轉發給MPU
 ## 資料格式：JSON
 ## 需要零件：DHT11溫溼度感測模組
-## 程式碼：DHT11(還沒寫)
+## 程式碼：DHT11
 
 # particalate sensor (PMS5003(G5))
 [懸浮微粒感測器 G5(PMS5003) 與 G7(PMS7003) 比較](http://aqicn.org/sensor/pms5003-7003/)
@@ -66,3 +66,7 @@
 # 0.96 inch OLED I2C (PMS5003(G5))
 [SSD1306 oled driver library](https://github.com/adafruit/Adafruit_SSD1306)
 [參考資料](http://arduino-er.blogspot.tw/2016/04/nodemcu-esp8266-to-display-on-128x64.html)
+
+## Arduino撰寫自己的程式庫
+* [Arduino撰寫自己的程式庫](http://yehnan.blogspot.tw/2013/01/arduino.html)
+* [C++學習資源](http://pydoing.blogspot.tw/2012/10/cpp-Understanding-of-cpp-progamming-language.html)
