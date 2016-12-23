@@ -11,6 +11,8 @@
 ## 開啟SFTP
 * [官方網站 SFTP server](https://wiki.openwrt.org/doc/howto/sftp.server)
 
+## 校正設備時間
+
 ### 軟體安裝包(待整理)
 [說明文件](https://wiki.openwrt.org/zh-cn/doc/techref/opkg)
 * 安裝指令 opkg
