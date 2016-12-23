@@ -11,3 +11,7 @@ http://lightluo.blogspot.tw/2011/05/tabletable.html
 http://zetcode.com/db/sqlitepythontutorial/
 
 http://www.cnblogs.com/tobeprogramer/p/3982417.html
+
+# OpenWRT 安裝 Sqlite3
+http://blog.csdn.net/mchdba/article/details/38943339
+http://www.sqlite.org/download.html
