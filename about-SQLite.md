@@ -15,5 +15,8 @@ http://zetcode.com/db/sqlitepythontutorial/
 http://www.cnblogs.com/tobeprogramer/p/3982417.html
 
 # OpenWRT 安裝 Sqlite3
+* 原本就有安裝好Sqlite3，需要另外安裝sqlite3-cli才可以直接查詢檔案
+
 http://blog.csdn.net/mchdba/article/details/38943339
+
 http://www.sqlite.org/download.html
