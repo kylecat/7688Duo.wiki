@@ -1,5 +1,7 @@
 [官方網站](http://www.sqlite.org/)
 
+[線上學習資源](http://www.runoob.com/sqlite/sqlite-commands.html)
+
 http://seacatcry.pixnet.net/blog/post/20104966-sqlite3(%E8%87%AA%E7%9C%8B)
 
 http://tw.gitbook.net/sqlite/sqlite_installation.html
