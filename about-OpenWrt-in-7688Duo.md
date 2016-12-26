@@ -16,13 +16,13 @@
 ### 軟體安裝包(待整理)
 [說明文件](https://wiki.openwrt.org/zh-cn/doc/techref/opkg)
 * 安裝指令 opkg
-* 搜尋package     opkg search <fullname>
-* 列出符合條件的 package opkg list | grep <myword>
+* 搜尋package   opkg search <fullname>
+* 列出符合條件的 opkg list | grep <myword>
+* 從OpenWrt Chaos 的網頁找比較方便
 
 ### 更新 python的pip
 * python版本 2.7.9
 * pip版本 1.5.6 (目前9.)更新指令`pip install -U pip`
-* 列出符合條件的 package opkg list | grep <myword>
 
 ### 背景執行程式(未驗證)
 [參考資料：鳥哥的linux私房菜](http://linux.vbird.org/linux_basic/0440processcontrol.php)
