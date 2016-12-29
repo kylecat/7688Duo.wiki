@@ -42,27 +42,28 @@ WantedBy=multi-user.target
 ============nginx.service檔內容============
 
 # uWsgi 啟動
-在/etc/init.d/ 底下建立一個uwsgi的檔案(權限755)
+* 在/etc/init.d/ 底下建立一個uwsgi的檔案(權限755)
+* 查詢啟動狀態 sudo service uwsgi status (啟動：start 停止：stop)
 
 ============uWsgi .service檔內容============
-#! /bin/sh
-# chkconfig: 2345 55 25
-# Description: Startup script for uwsgi webserver on Debian. Place in /etc/init.d and
-# run 'update-rc.d -f uwsgi defaults', or use the appropriate command on your
-# distro. For CentOS/Redhat run: 'chkconfig --add uwsgi'
+#!/bin/sh
+#chkconfig: 2345 55 25
+#Description: Startup script for uwsgi webserver on Debian. Place in /etc/init.d and
+#run 'update-rc.d -f uwsgi defaults', or use the appropriate command on your
+#distro. For CentOS/Redhat run: 'chkconfig --add uwsgi'
  
-### BEGIN INIT INFO
-# Provides:          uwsgi
-# Required-Start:    $all
-# Required-Stop:     $all
-# Default-Start:     2 3 4 5
-# Default-Stop:      0 1 6
-# Short-Description: starts the uwsgi web server
-# Description:       starts uwsgi using start-stop-daemon
-### END INIT INFO
+###BEGIN INIT INFO
+#Provides:          uwsgi
+#Required-Start:    $all
+#Required-Stop:     $all
+#Default-Start:     2 3 4 5
+#Default-Stop:      0 1 6
+#Short-Description: starts the uwsgi web server
+#Description:       starts uwsgi using start-stop-daemon
+###END INIT INFO
  
-# Author:   licess
-# website:  http://lnmp.org
+#Author:   licess
+#website:  http://lnmp.org
  
 PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
 DESC="uwsgi daemon"
